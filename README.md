@@ -13,14 +13,14 @@
 
 |||
 |---|---|
-| 💼 Primary Career |  Reverse Engineer · Network Hacking |
-| 🛠️ Secondary Career | Independent Scientist · Creator |
+| 💼 Primary Career | Cybersecurity Expert  |
+| 🛠️ Secondary Career | Indie Scientist · Creator |
 
 ---
 
 ### 🗣️ Languages
 
-🇬🇧 English &nbsp;·&nbsp; 🇨🇳 Chinese &nbsp;·&nbsp; 🇪🇸 Spanish
+🇬🇧 English &nbsp;·&nbsp; 🇨🇳 Chinese
 
 ---
 
@@ -32,7 +32,6 @@
 ![C](https://img.shields.io/badge/C-000?&logo=c)
 ![C++](https://img.shields.io/badge/C++-000?&logo=cplusplus)
 ![Go](https://img.shields.io/badge/Go-000?&logo=go)
-![Lua](https://img.shields.io/badge/Lua-000?&logo=lua)
 ![Assembly](https://img.shields.io/badge/Assembly-000?&logo=assemblyscript)
 ![Shellscript](https://img.shields.io/badge/Shellscript-000?&logo=gnubash)
 
