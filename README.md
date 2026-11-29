@@ -1,6 +1,6 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=1f6feb&size=32&center=true&vCenter=true&width=700&lines=Hi+👋,+I'm+Allen+Eveland;No-Hat+Hacker+💻;Independent+Scientist+🔬)
+![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=1f6feb&size=32&center=true&vCenter=true&width=700&lines=Hi+👋,+I'm+Allen+Eveland;Chill+Developer+💻;Independent+Scientist+🔬)
 
 [![GitHub](https://img.shields.io/badge/GitHub-AllenEveland-000?style=flat-square&logo=github&logoColor=white)](https://github.com/AllenEveland)
 [![Followers](https://img.shields.io/github/followers/AllenEveland?style=flat-square&logo=github&label=Followers)](https://github.com/AllenEveland?tab=followers)
@@ -13,8 +13,8 @@
 
 |||
 |---|---|
-| 💼 Primary Career | Cybersecurity Expert  |
-| 🛠️ Secondary Career | Indie Scientist · Creator |
+| 💼 Primary Career | Computer Engineer |
+| 🛠️ Secondary Career | Indie Scientist |
 
 ---
 
@@ -39,7 +39,8 @@
 
 ![Linux](https://img.shields.io/badge/Linux-000?&logo=linux)
 ![Windows](https://img.shields.io/badge/Windows-000?&logo=windows)
-![Neovim](https://img.shields.io/badge/Neovim-000?&logo=neovim)
+![Vim](https://img.shields.io/badge/Vim-000?&logo=vim)
+![SublimeText](https://img.shields.io/badge/SublimeText-000?&logo=sublimetext)
 
 ---
 
